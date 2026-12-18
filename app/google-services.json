@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "740218674515",
+    "project_id": "crimson-store",
+    "storage_bucket": "crimson-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740218674515:android:f0861b62e7c3d349d115a6",
+        "android_client_info": {
+          "package_name": "com.gurkhafury.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo7FHpmfscaHdBogN_1efCigkTwbfooWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740218674515:android:eb2a932182f5e690d115a6",
+        "android_client_info": {
+          "package_name": "gg.gurkhafury.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo7FHpmfscaHdBogN_1efCigkTwbfooWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
