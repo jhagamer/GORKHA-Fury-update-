@@ -37,7 +37,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
   )) { changes.tryEmit(it) }
 
   fun clearError() { error = null }
-  fun setAmbient(on: Boolean) { ambient = on; prefs.edit().putBoolean("ambient", on).apply() }
+  fun setAmbientEnabled(on: Boolean) { ambient = on; prefs.edit().putBoolean("ambient", on).apply() }
   fun setDynamic(on: Boolean) { dynamicColor = on; prefs.edit().putBoolean("dynamic", on).apply() }
 
   private fun launchBusy(block: suspend () -> Unit) {

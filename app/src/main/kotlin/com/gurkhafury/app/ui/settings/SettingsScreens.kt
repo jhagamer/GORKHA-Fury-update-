@@ -227,7 +227,7 @@ fun AppearanceScreen(vm: AppViewModel, nav: Navigator) {
       ListItem(
         headlineContent = { Text("Animated background") },
         supportingContent = { Text("Soft moving colour glow: mesh gradient, aurora waves, floating dust and a vignette. Turn off to save battery.") },
-        trailingContent = { Switch(vm.ambient, { vm.setAmbient(it) }) },
+        trailingContent = { Switch(vm.ambient, { vm.setAmbientEnabled(it) }) },
       )
       Text("Light or dark follows your phone setting.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 16.dp))
     }
